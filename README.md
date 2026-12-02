@@ -158,7 +158,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (89 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (91 KB)
 
 ### Search large photos only
 
@@ -196,7 +196,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-large-photos.mjs) · [cURL](examples/curl/search-large-photos.sh) · [Output sample](output-samples/search-large-photos.json) (88 KB)
+[Node.js](examples/nodejs/search-large-photos.mjs) · [cURL](examples/curl/search-large-photos.sh) · [Output sample](output-samples/search-large-photos.json) (91 KB)
 
 ### Search images by color
 
@@ -232,7 +232,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-color.mjs) · [cURL](examples/curl/search-color.sh) · [Output sample](output-samples/search-color.json) (88 KB)
+[Node.js](examples/nodejs/search-color.mjs) · [cURL](examples/curl/search-color.sh) · [Output sample](output-samples/search-color.json) (90 KB)
 
 ### Search images from the past week
 
@@ -268,7 +268,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-recent.mjs) · [cURL](examples/curl/search-recent.sh) · [Output sample](output-samples/search-recent.json) (97 KB)
+[Node.js](examples/nodejs/search-recent.mjs) · [cURL](examples/curl/search-recent.sh) · [Output sample](output-samples/search-recent.json) (98 KB)
 
 ### Search images in another country and language
 
@@ -306,7 +306,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-country.mjs) · [cURL](examples/curl/search-country.sh) · [Output sample](output-samples/search-country.json) (92 KB)
+[Node.js](examples/nodejs/search-country.mjs) · [cURL](examples/curl/search-country.sh) · [Output sample](output-samples/search-country.json) (94 KB)
 
 ## Example output
 
@@ -325,10 +325,10 @@ A real response from `GET /v1/google/images/search`, trimmed to the first items 
       "source": "www.sftravel.com",
       "source_logo": null,
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi3vHH0kQAGl1WP6CLgSHiX_aLhTNEEXCWLzYtiAiykw&s=10",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi3vHH0kQAGl1WP6CLgSHiX_aLhTNEEXCWLzYtiAiykw&s=10",
       "original": "https://www.sftravel.com/sites/default/files/styles/hero/public/2024-06/golden-gate-bridge-bay-sunset.jpg.webp?h=e4f440a4&itok=OwHxs5a1",
-      "original_width": 1080,
-      "original_height": 1920,
+      "original_width": 1920,
+      "original_height": 1080,
       "original_size": "283KB",
       "is_product": false,
       "is_licensable": false,
@@ -343,10 +343,10 @@ A real response from `GET /v1/google/images/search`, trimmed to the first items 
       "source": "en.wikipedia.org",
       "source_logo": null,
       "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNDcUZBZQwfHZUJcqGXIWwzTBEvV6Ik-lMllgv6x5G0w&s",
-      "image": "data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNDcUZBZQwfHZUJcqGXIWwzTBEvV6Ik-lMllgv6x5G0w&s",
       "original": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-      "original_width": 3368,
-      "original_height": 5388,
+      "original_width": 5388,
+      "original_height": 3368,
       "original_size": "13.2MB",
       "is_product": false,
       "is_licensable": false,
@@ -478,6 +478,7 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 
 - [Google Lens API](https://github.com/scrape-badger/google-lens-api): Reverse image search with visual matches, exact matches and product prices
 - [Google SERP API](https://github.com/scrape-badger/google-serp-api): Organic results, ads, AI Overviews, People Also Ask and knowledge graph
+- [Google Video Search Scraper API](https://github.com/scrape-badger/google-video-scraper): Results of Google's Videos tab for any query, country and language
 - [Google Scraper API](https://github.com/scrape-badger/google-scraper-api): Every Google product we cover, with one example repo per product
 
 ## Learn more
